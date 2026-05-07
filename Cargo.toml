@@ -1,0 +1,8 @@
+[package]
+name = "apkrename"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+which = "7"
